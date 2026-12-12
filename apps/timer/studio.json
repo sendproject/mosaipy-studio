@@ -1,0 +1,18 @@
+{
+  "name": { "en": "Kitchen timer", "it": "Timer da cucina", "es": "Temporizador de cocina", "fr": "Minuteur de cuisine", "de": "Küchentimer" },
+  "description": {
+    "en": "Tap a time, tap Start. A ring of sixty marks empties as the time runs and the tablet rings at the end, until someone touches it. Tapping a time again adds it on top.",
+    "it": "Tocchi un tempo, tocchi Avvia. Un anello di sessanta tacche si svuota mentre il tempo scorre e alla fine il tablet suona, finché qualcuno non lo tocca. Toccando di nuovo un tempo lo si aggiunge.",
+    "es": "Tocas un tiempo, tocas Iniciar. Un anillo de sesenta marcas se vacía mientras corre el tiempo y al final la tableta suena, hasta que alguien la toca. Tocar otra vez un tiempo lo suma.",
+    "fr": "Touchez un temps, touchez Démarrer. Un anneau de soixante repères se vide pendant que le temps passe et la tablette sonne à la fin, jusqu'à ce qu'on la touche. Toucher de nouveau un temps l'ajoute.",
+    "de": "Eine Zeit antippen, Start antippen. Ein Ring aus sechzig Strichen leert sich, während die Zeit läuft, und am Ende klingelt das Tablet, bis es jemand berührt. Erneutes Antippen einer Zeit addiert sie."
+  },
+  "settings": {
+    "en": "The six times can be changed with a message (minutes): {\"minutes\": [1, 3, 5, 10, 15, 30]}.",
+    "it": "I sei tempi si cambiano con un messaggio (minuti): {\"minutes\": [1, 3, 5, 10, 15, 30]}."
+  },
+  "category": "home",
+  "author": { "name": "Mosaipy" },
+  "version": 1,
+  "uses": ["messages", "storage", "sound"]
+}

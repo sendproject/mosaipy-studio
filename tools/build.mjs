@@ -122,7 +122,8 @@ await esbuildBuild({
   entryPoints: [join(ROOT, "tools", "player", "player.tsx")],
   bundle: true, minify: true, format: "iife", target: "es2019", outfile: join(DIST, "player.js"),
   alias: { "react-native": "react-native-web" },
-  define: { "process.env.NODE_ENV": '"production"', __DEV__: "false" },
+  // react-native-web's Animated reads `global`, which a browser doesn't have.
+  define: { "process.env.NODE_ENV": '"production"', __DEV__: "false", global: "globalThis" },
   logLevel: "warning", legalComments: "none",
 });
 console.log(`✓ dist/ built: catalog.json, ${out.length} bundles, player.js`);

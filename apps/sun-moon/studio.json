@@ -1,0 +1,14 @@
+{
+  "name": { "en": "Sun and moon", "it": "Sole e luna", "es": "Sol y luna", "fr": "Soleil et lune", "de": "Sonne und Mond" },
+  "description": {
+    "en": "Where the sun is on its way across the sky right now, today's sunrise and sunset, the length of the day and the phase of the moon. Worked out on the tablet from its position and its clock, without the network.",
+    "it": "Dove si trova il sole nel suo percorso in questo momento, alba e tramonto di oggi, le ore di luce e la fase della luna. Calcolato sul tablet dalla sua posizione e dal suo orologio, senza usare la rete.",
+    "es": "Dónde está el sol en su recorrido ahora mismo, el amanecer y el atardecer de hoy, las horas de luz y la fase de la luna. Calculado en la tableta con su posición y su reloj, sin usar la red.",
+    "fr": "Où se trouve le soleil sur son parcours en ce moment, le lever et le coucher du jour, la durée du jour et la phase de la lune. Calculé sur la tablette à partir de sa position et de son horloge, sans réseau.",
+    "de": "Wo die Sonne gerade auf ihrem Weg über den Himmel steht, Sonnenaufgang und Sonnenuntergang von heute, die Tageslänge und die Mondphase. Auf dem Tablet aus Standort und Uhr berechnet, ohne Netzwerk."
+  },
+  "category": "weather",
+  "author": { "name": "Mosaipy" },
+  "version": 1,
+  "uses": ["location"]
+}

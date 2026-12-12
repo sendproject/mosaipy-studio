@@ -1,0 +1,18 @@
+{
+  "name": { "en": "Wall calendar", "it": "Calendario da parete", "es": "Calendario de pared", "fr": "Calendrier mural", "de": "Wandkalender" },
+  "description": {
+    "en": "The month with today marked, and next to it today's date and what is coming up. Days with something on carry a dot.",
+    "it": "Il mese con il giorno di oggi in evidenza e, accanto, la data di oggi e i prossimi impegni. I giorni con qualcosa in programma hanno un puntino.",
+    "es": "El mes con el día de hoy marcado y, al lado, la fecha de hoy y lo que viene. Los días con algo previsto llevan un punto.",
+    "fr": "Le mois avec le jour d'aujourd'hui marqué et, à côté, la date du jour et ce qui arrive. Les jours occupés portent un point.",
+    "de": "Der Monat mit dem heutigen Tag markiert, daneben das heutige Datum und was ansteht. Tage mit einem Termin haben einen Punkt."
+  },
+  "settings": {
+    "en": "Send a message: {\"events\": [{\"date\": \"2027-01-06\", \"title\": \"Dentist 5 pm\"}]}. Past events drop out by themselves; add \"weekStart\": \"sunday\" for weeks that start on Sunday.",
+    "it": "Manda un messaggio: {\"events\": [{\"date\": \"2027-01-06\", \"title\": \"Dentista ore 17\"}]}. Gli impegni passati spariscono da soli; aggiungi \"weekStart\": \"sunday\" per le settimane che iniziano di domenica."
+  },
+  "category": "home",
+  "author": { "name": "Mosaipy" },
+  "version": 1,
+  "uses": ["messages", "storage"]
+}

@@ -1,0 +1,18 @@
+{
+  "name": { "en": "Announcements", "it": "Avvisi", "es": "Avisos", "fr": "Annonces", "de": "Hinweise" },
+  "description": {
+    "en": "A few full-screen notices, one after the other, each on its own colour. For a shop window, a waiting room or an office hall. Touching the screen goes to the next one.",
+    "it": "Alcuni avvisi a tutto schermo, uno dopo l'altro, ognuno con il suo colore. Per una vetrina, una sala d'attesa o l'ingresso di un ufficio. Toccando lo schermo si passa al successivo.",
+    "es": "Unos avisos a pantalla completa, uno tras otro, cada uno con su color. Para un escaparate, una sala de espera o la entrada de una oficina. Tocar la pantalla pasa al siguiente.",
+    "fr": "Quelques annonces en plein écran, l'une après l'autre, chacune avec sa couleur. Pour une vitrine, une salle d'attente ou un hall de bureau. Toucher l'écran passe à la suivante.",
+    "de": "Einige Hinweise im Vollbild, einer nach dem anderen, jeder in seiner Farbe. Für ein Schaufenster, ein Wartezimmer oder einen Büroeingang. Ein Tippen auf den Bildschirm zeigt den nächsten."
+  },
+  "settings": {
+    "en": "Send a message: {\"seconds\": 10, \"slides\": [{\"title\": \"Closed on Monday\", \"text\": \"We are back on Tuesday at 9\", \"colour\": \"coral\"}]}. Colours: coral, forest, ocean, plum, sun, ink.",
+    "it": "Manda un messaggio: {\"seconds\": 10, \"slides\": [{\"title\": \"Lunedì chiuso\", \"text\": \"Riapriamo martedì alle 9\", \"colour\": \"coral\"}]}. Colori: coral, forest, ocean, plum, sun, ink."
+  },
+  "category": "signage",
+  "author": { "name": "Mosaipy" },
+  "version": 1,
+  "uses": ["messages", "storage"]
+}

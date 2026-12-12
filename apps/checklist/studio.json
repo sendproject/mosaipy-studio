@@ -1,0 +1,18 @@
+{
+  "name": { "en": "Today's list", "it": "Lista di oggi", "es": "Lista de hoy", "fr": "Liste du jour", "de": "Liste für heute" },
+  "description": {
+    "en": "The things to do today, each with a large box to tick with a finger. The bar fills as they get done and every box clears at midnight. For a morning routine at home or the opening jobs of a shop.",
+    "it": "Le cose da fare oggi, ognuna con una casella grande da spuntare con il dito. La barra si riempie man mano e a mezzanotte le caselle si svuotano. Per le abitudini del mattino a casa o i lavori di apertura di un negozio.",
+    "es": "Las cosas que hacer hoy, cada una con una casilla grande para marcar con el dedo. La barra se llena a medida que se hacen y a medianoche las casillas se vacían. Para la rutina de la mañana en casa o las tareas de apertura de una tienda.",
+    "fr": "Les choses à faire aujourd'hui, chacune avec une grande case à cocher du doigt. La barre se remplit au fur et à mesure et les cases se vident à minuit. Pour la routine du matin à la maison ou l'ouverture d'un magasin.",
+    "de": "Die Aufgaben für heute, jede mit einem großen Kästchen zum Abhaken mit dem Finger. Der Balken füllt sich nach und nach, um Mitternacht leeren sich die Kästchen. Für die Morgenroutine zu Hause oder das Öffnen eines Ladens."
+  },
+  "settings": {
+    "en": "Send a message: {\"title\": \"Before opening\", \"tasks\": [\"Lights on\", \"Coffee machine\", \"Check the till\"]}. Up to twelve tasks.",
+    "it": "Manda un messaggio: {\"title\": \"Prima di aprire\", \"tasks\": [\"Accendere le luci\", \"Macchina del caffè\", \"Controllare la cassa\"]}. Fino a dodici voci."
+  },
+  "category": "home",
+  "author": { "name": "Mosaipy" },
+  "version": 1,
+  "uses": ["messages", "storage"]
+}

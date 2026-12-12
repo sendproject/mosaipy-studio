@@ -1,0 +1,29 @@
+{
+  "name": {
+    "en": "World clocks",
+    "it": "Orologi del mondo",
+    "es": "Relojes del mundo",
+    "fr": "Horloges du monde",
+    "de": "Weltuhren"
+  },
+  "description": {
+    "en": "The time in up to six cities side by side. Each card is light by day and dark by night, and says how many hours it is ahead of or behind the tablet.",
+    "it": "L'ora in un massimo di sei città, una accanto all'altra. Ogni scheda è chiara di giorno e scura di notte, e dice quante ore è avanti o indietro rispetto al tablet.",
+    "es": "La hora en hasta seis ciudades, una al lado de otra. Cada tarjeta es clara de día y oscura de noche, y dice cuántas horas va por delante o por detrás de la tableta.",
+    "fr": "L'heure dans six villes au plus, côte à côte. Chaque carte est claire le jour et sombre la nuit, et indique son avance ou son retard sur la tablette.",
+    "de": "Die Uhrzeit in bis zu sechs Städten nebeneinander. Jede Karte ist tagsüber hell und nachts dunkel und zeigt, wie viele Stunden sie dem Tablet voraus oder hinterher ist."
+  },
+  "settings": {
+    "en": "Send a message: {\"cities\": [{\"name\": \"Milan\", \"zone\": \"Europe/Rome\"}, {\"name\": \"Dubai\", \"zone\": \"Asia/Dubai\"}]}. \"zone\" is a time zone name; summer time follows by itself. On Android 5 and 6 a less common zone also needs \"offset\" (hours from universal time).",
+    "it": "Manda un messaggio: {\"cities\": [{\"name\": \"Milano\", \"zone\": \"Europe/Rome\"}, {\"name\": \"Dubai\", \"zone\": \"Asia/Dubai\"}]}. \"zone\" è il nome di un fuso orario; l'ora legale si aggiorna da sola. Su Android 5 e 6 un fuso poco comune vuole anche \"offset\" (ore dal tempo universale)."
+  },
+  "category": "clock",
+  "author": {
+    "name": "Mosaipy"
+  },
+  "version": 1,
+  "uses": [
+    "messages",
+    "storage"
+  ]
+}
