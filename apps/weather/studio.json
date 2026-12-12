@@ -1,0 +1,14 @@
+{
+  "name": { "en": "Weather", "it": "Meteo", "es": "El tiempo", "fr": "Météo", "de": "Wetter" },
+  "description": {
+    "en": "The weather where the tablet is, now and for the next six hours, on a background that follows the sky. Data from Open-Meteo, refreshed every 15 minutes.",
+    "it": "Il tempo dove si trova il tablet, adesso e per le prossime sei ore, su uno sfondo che segue il cielo. Dati di Open-Meteo, aggiornati ogni 15 minuti.",
+    "es": "El tiempo donde está la tableta, ahora y en las próximas seis horas, con un fondo que sigue al cielo. Datos de Open-Meteo, actualizados cada 15 minutos.",
+    "fr": "La météo là où se trouve la tablette, maintenant et pour les six prochaines heures, sur un fond qui suit le ciel. Données Open-Meteo, mises à jour toutes les 15 minutes.",
+    "de": "Das Wetter am Ort des Tablets, jetzt und für die nächsten sechs Stunden, auf einem Hintergrund, der dem Himmel folgt. Daten von Open-Meteo, alle 15 Minuten aktualisiert."
+  },
+  "category": "weather",
+  "author": { "name": "Mosaipy" },
+  "version": 1,
+  "uses": ["network", "location"]
+}

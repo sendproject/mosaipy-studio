@@ -1,0 +1,18 @@
+{
+  "name": { "en": "Welcome sign", "it": "Cartello di benvenuto", "es": "Cartel de bienvenida", "fr": "Panneau de bienvenue", "de": "Willkommensschild" },
+  "description": {
+    "en": "The name of your place, a greeting that follows the time of day, and today's opening hours with open or closed. For a shop window, a reception desk or an entrance.",
+    "it": "Il nome della tua attività, un saluto che cambia con l'ora e gli orari di oggi con aperto o chiuso. Per una vetrina, una reception o un ingresso.",
+    "es": "El nombre de tu negocio, un saludo que cambia con la hora y el horario de hoy con abierto o cerrado. Para un escaparate, una recepción o una entrada.",
+    "fr": "Le nom de votre établissement, un message qui suit l'heure et les horaires du jour avec ouvert ou fermé. Pour une vitrine, un accueil ou une entrée.",
+    "de": "Der Name deines Geschäfts, ein Gruß je nach Tageszeit und die heutigen Öffnungszeiten mit geöffnet oder geschlossen. Für ein Schaufenster, einen Empfang oder einen Eingang."
+  },
+  "settings": {
+    "en": "Send a message: {\"name\": \"Bakery Rossi\", \"line\": \"Fresh bread since 1962\", \"hours\": \"7:00-13:00, 16:00-19:30\", \"colour\": \"terracotta\"}. Colours: terracotta, olive, ocean, plum, sand.",
+    "it": "Manda un messaggio: {\"name\": \"Panificio Rossi\", \"line\": \"Pane fresco dal 1962\", \"hours\": \"7:00-13:00, 16:00-19:30\", \"colour\": \"terracotta\"}. Colori: terracotta, olive, ocean, plum, sand."
+  },
+  "category": "shop",
+  "author": { "name": "Mosaipy" },
+  "version": 1,
+  "uses": ["messages", "storage"]
+}

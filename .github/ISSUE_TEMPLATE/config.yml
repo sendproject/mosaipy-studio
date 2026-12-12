@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ideas and requests for mini apps
+    url: https://github.com/sendproject/mosaipy-studio/discussions
+    about: Propose a mini app, ask for one, or show what you built.
+  - name: A problem with a mini app
+    url: https://github.com/sendproject/mosaipy-studio/discussions/categories/q-a
+    about: Say which mini app, what you expected and what happened.

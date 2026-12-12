@@ -1,0 +1,14 @@
+{
+  "name": { "en": "Sky clock", "it": "Orologio del cielo", "es": "Reloj del cielo", "fr": "Horloge du ciel", "de": "Himmelsuhr" },
+  "description": {
+    "en": "The time and the date over a sky that changes with the hour: dawn, day, sunset and night, with the sun or the moon moving across.",
+    "it": "L'ora e la data su un cielo che cambia con l'ora del giorno: alba, giorno, tramonto e notte, con il sole o la luna che si spostano.",
+    "es": "La hora y la fecha sobre un cielo que cambia según la hora: amanecer, día, atardecer y noche, con el sol o la luna en movimiento.",
+    "fr": "L'heure et la date sur un ciel qui change avec l'heure : aube, jour, coucher du soleil et nuit, avec le soleil ou la lune qui se déplace.",
+    "de": "Uhrzeit und Datum vor einem Himmel, der sich mit der Tageszeit ändert: Morgen, Tag, Abend und Nacht, mit wandernder Sonne oder Mond."
+  },
+  "category": "clock",
+  "author": { "name": "Mosaipy" },
+  "version": 1,
+  "uses": []
+}

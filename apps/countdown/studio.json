@@ -1,0 +1,18 @@
+{
+  "name": { "en": "Countdown", "it": "Conto alla rovescia", "es": "Cuenta atrás", "fr": "Compte à rebours", "de": "Countdown" },
+  "description": {
+    "en": "Days, hours, minutes and seconds to an event, on bright cards with confetti. Without settings it counts to the next New Year.",
+    "it": "Giorni, ore, minuti e secondi a un evento, su schede colorate con i coriandoli. Senza impostazioni conta fino al prossimo Capodanno.",
+    "es": "Días, horas, minutos y segundos hasta un evento, en tarjetas de colores con confeti. Sin ajustes cuenta hasta el próximo Año Nuevo.",
+    "fr": "Jours, heures, minutes et secondes jusqu'à un événement, sur des cartes colorées avec des confettis. Sans réglage, jusqu'au prochain Nouvel An.",
+    "de": "Tage, Stunden, Minuten und Sekunden bis zu einem Ereignis, auf bunten Karten mit Konfetti. Ohne Einstellung bis zum nächsten Neujahr."
+  },
+  "settings": {
+    "en": "Send a message: {\"title\": \"Summer sale\", \"date\": \"2027-06-01T09:00\"}.",
+    "it": "Manda un messaggio: {\"title\": \"Saldi estivi\", \"date\": \"2027-06-01T09:00\"}."
+  },
+  "category": "signage",
+  "author": { "name": "Mosaipy" },
+  "version": 1,
+  "uses": ["messages", "storage"]
+}

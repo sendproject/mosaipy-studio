@@ -1,0 +1,18 @@
+{
+  "name": { "en": "Menu of the day", "it": "Menù del giorno", "es": "Menú del día", "fr": "Menu du jour", "de": "Tageskarte" },
+  "description": {
+    "en": "Today's dishes, a short description and the prices on a chalkboard. For a café, a restaurant or a canteen. It shows a sample menu until you send yours.",
+    "it": "I piatti di oggi, una breve descrizione e i prezzi su una lavagna. Per un bar, un ristorante o una mensa. Mostra un menù di esempio finché non mandi il tuo.",
+    "es": "Los platos de hoy, una breve descripción y los precios en una pizarra. Para una cafetería, un restaurante o un comedor. Muestra un menú de ejemplo hasta que envíes el tuyo.",
+    "fr": "Les plats du jour, une courte description et les prix sur une ardoise. Pour un café, un restaurant ou une cantine. Il affiche un menu d'exemple jusqu'à ce que vous envoyiez le vôtre.",
+    "de": "Die Gerichte des Tages mit kurzer Beschreibung und Preisen auf einer Kreidetafel. Für ein Café, ein Restaurant oder eine Kantine. Bis du deine schickst, zeigt sie ein Beispiel."
+  },
+  "settings": {
+    "en": "Send a message: {\"title\": \"Today's menu\", \"items\": [{\"name\": \"Lasagne\", \"note\": \"with ragù\", \"price\": \"9.50\"}], \"footer\": \"Ask us about allergens\"}. Up to 10 dishes.",
+    "it": "Manda un messaggio: {\"title\": \"Il menù di oggi\", \"items\": [{\"name\": \"Lasagne\", \"note\": \"al ragù\", \"price\": \"9,50\"}], \"footer\": \"Chiedici degli allergeni\"}. Fino a 10 piatti."
+  },
+  "category": "shop",
+  "author": { "name": "Mosaipy" },
+  "version": 1,
+  "uses": ["messages", "storage"]
+}

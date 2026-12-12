@@ -1,0 +1,18 @@
+{
+  "name": { "en": "Notes board", "it": "Bacheca dei promemoria", "es": "Tablón de notas", "fr": "Tableau de notes", "de": "Notizbrett" },
+  "description": {
+    "en": "Coloured sticky notes on a cork board, for the family or the office. Add one from your phone and it appears on the screen; up to 12 at a time.",
+    "it": "Post-it colorati su una bacheca di sughero, per la famiglia o l'ufficio. Ne aggiungi uno dal telefono e compare sullo schermo; fino a 12 alla volta.",
+    "es": "Notas adhesivas de colores en un tablón de corcho, para la familia o la oficina. Añade una desde el móvil y aparece en la pantalla; hasta 12 a la vez.",
+    "fr": "Des post-it colorés sur un tableau en liège, pour la famille ou le bureau. Ajoutez-en un depuis votre téléphone et il apparaît à l'écran ; jusqu'à 12 à la fois.",
+    "de": "Bunte Haftnotizen auf einer Korkwand, für die Familie oder das Büro. Eine vom Handy hinzufügen, und sie erscheint auf dem Bildschirm; bis zu 12 gleichzeitig."
+  },
+  "settings": {
+    "en": "Send a message: {\"add\": \"Buy milk\"} adds one, {\"notes\": [\"A\", \"B\"]} replaces them all, {\"clear\": true} removes them.",
+    "it": "Manda un messaggio: {\"add\": \"Comprare il latte\"} ne aggiunge uno, {\"notes\": [\"A\", \"B\"]} li sostituisce tutti, {\"clear\": true} li toglie."
+  },
+  "category": "home",
+  "author": { "name": "Mosaipy" },
+  "version": 1,
+  "uses": ["messages", "storage"]
+}

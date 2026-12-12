@@ -1,0 +1,18 @@
+{
+  "name": { "en": "Mosaic", "it": "Mosaico", "es": "Mosaico", "fr": "Mosaïque", "de": "Mosaik" },
+  "description": {
+    "en": "Rounded tiles in warm colours that change a few at a time. A quiet screen for when there's nothing else to show. Three palettes: sunset, sea and garden.",
+    "it": "Tessere arrotondate in colori caldi che cambiano poche alla volta. Uno schermo tranquillo per quando non c'è altro da mostrare. Tre tavolozze: tramonto, mare e giardino.",
+    "es": "Teselas redondeadas en colores cálidos que cambian poco a poco. Una pantalla tranquila para cuando no hay nada más que mostrar. Tres paletas: atardecer, mar y jardín.",
+    "fr": "Des tesselles arrondies aux couleurs chaudes qui changent peu à peu. Un écran calme quand il n'y a rien d'autre à montrer. Trois palettes : coucher de soleil, mer et jardin.",
+    "de": "Abgerundete Kacheln in warmen Farben, die sich nach und nach ändern. Ein ruhiger Bildschirm, wenn es sonst nichts zu zeigen gibt. Drei Paletten: Sonnenuntergang, Meer und Garten."
+  },
+  "settings": {
+    "en": "Send a message: {\"palette\": \"sunset\"}, \"sea\" or \"garden\".",
+    "it": "Manda un messaggio: {\"palette\": \"sunset\"} (tramonto), \"sea\" (mare) o \"garden\" (giardino)."
+  },
+  "category": "fun",
+  "author": { "name": "Mosaipy" },
+  "version": 1,
+  "uses": ["messages", "storage"]
+}

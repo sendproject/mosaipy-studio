@@ -1,0 +1,18 @@
+{
+  "name": { "en": "Now serving", "it": "Eliminacode", "es": "Turno", "fr": "Numéro d'attente", "de": "Wartenummer" },
+  "description": {
+    "en": "The queue number, large and easy to read, with a short sound when it changes. Tap the screen to call the next number, or change it from your phone.",
+    "it": "Il numero del turno, grande e leggibile, con un breve suono quando cambia. Tocca lo schermo per chiamare il numero successivo, oppure cambialo dal telefono.",
+    "es": "El número de turno, grande y fácil de leer, con un sonido breve al cambiar. Toca la pantalla para llamar al siguiente, o cámbialo desde el móvil.",
+    "fr": "Le numéro d'attente, grand et lisible, avec un son bref à chaque changement. Touchez l'écran pour appeler le suivant, ou changez-le depuis votre téléphone.",
+    "de": "Die Wartenummer, groß und gut lesbar, mit einem kurzen Ton beim Wechsel. Bildschirm antippen für die nächste Nummer, oder vom Handy aus ändern."
+  },
+  "settings": {
+    "en": "Send a message: {\"next\": true} for the next number, {\"number\": 42} for a given one, {\"desk\": \"Desk 2\"} for the text under it.",
+    "it": "Manda un messaggio: {\"next\": true} per il numero successivo, {\"number\": 42} per un numero preciso, {\"desk\": \"Sportello 2\"} per il testo sotto."
+  },
+  "category": "shop",
+  "author": { "name": "Mosaipy" },
+  "version": 1,
+  "uses": ["messages", "storage", "sound"]
+}
