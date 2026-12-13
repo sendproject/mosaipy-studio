@@ -11,13 +11,14 @@
 //   node tools/build.mjs            check and build
 //   node tools/build.mjs --check    check only
 
+import { fileURLToPath } from "node:url";
 import { readdirSync, readFileSync, existsSync, mkdirSync, writeFileSync, copyFileSync, rmSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
 import { transform, build as esbuildBuild } from "esbuild";
 import { checkCode } from "./checks.mjs";
 
-const ROOT = new URL("..", import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const APPS = join(ROOT, "apps");
 const DIST = join(ROOT, "dist");
 const CHECK_ONLY = process.argv.includes("--check");
