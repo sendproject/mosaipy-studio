@@ -1,0 +1,30 @@
+{
+  "name": {
+    "en": "Focus rounds",
+    "it": "Giri di concentrazione",
+    "es": "Rondas de concentración",
+    "fr": "Tours de concentration",
+    "de": "Konzentrationsrunden"
+  },
+  "description": {
+    "en": "Work in rounds with a pause after each one: 25 minutes of focus, 5 of break, a longer break after four rounds. The screen fills with colour as the time goes and two beeps mark every change.",
+    "it": "Si lavora a giri con una pausa dopo ognuno: 25 minuti di concentrazione, 5 di pausa, una pausa più lunga dopo quattro giri. Lo schermo si riempie di colore mentre il tempo passa e due bip segnano ogni cambio.",
+    "es": "Se trabaja por rondas con un descanso tras cada una: 25 minutos de concentración, 5 de descanso y un descanso más largo tras cuatro rondas. La pantalla se llena de color según pasa el tiempo y dos pitidos marcan cada cambio.",
+    "fr": "On travaille par tours avec une pause après chacun : 25 minutes de concentration, 5 de pause, une pause plus longue après quatre tours. L'écran se remplit de couleur à mesure que le temps passe et deux bips marquent chaque changement.",
+    "de": "Arbeiten in Runden mit einer Pause nach jeder: 25 Minuten Konzentration, 5 Minuten Pause, nach vier Runden eine längere. Der Bildschirm füllt sich mit Farbe, während die Zeit läuft, und zwei Pieptöne markieren jeden Wechsel."
+  },
+  "settings": {
+    "en": "The lengths can be changed with a message (minutes): {\"focus\": 25, \"break\": 5, \"long\": 15, \"rounds\": 4}.",
+    "it": "Le durate si cambiano con un messaggio (minuti): {\"focus\": 25, \"break\": 5, \"long\": 15, \"rounds\": 4}."
+  },
+  "category": "office",
+  "author": {
+    "name": "Mosaipy"
+  },
+  "version": 1,
+  "uses": [
+    "messages",
+    "storage",
+    "sound"
+  ]
+}

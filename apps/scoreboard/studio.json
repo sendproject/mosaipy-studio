@@ -1,0 +1,29 @@
+{
+  "name": {
+    "en": "Scoreboard",
+    "it": "Segnapunti",
+    "es": "Marcador",
+    "fr": "Tableau des scores",
+    "de": "Punktetafel"
+  },
+  "description": {
+    "en": "Half of the screen for each team: a touch gives a point, the small button takes one back, and the sets won are counted underneath. For table tennis, table football or cards. The score is kept if the tablet restarts.",
+    "it": "Metà schermo per ogni squadra: un tocco dà un punto, il pulsante piccolo ne toglie uno e sotto si contano i set vinti. Per ping pong, calcio balilla o carte. Il punteggio resta se il tablet si riavvia.",
+    "es": "Media pantalla para cada equipo: un toque da un punto, el botón pequeño quita uno y debajo se cuentan los sets ganados. Para ping-pong, futbolín o cartas. El marcador se conserva si la tableta se reinicia.",
+    "fr": "Une moitié d'écran par équipe : un toucher donne un point, le petit bouton en retire un et les sets gagnés sont comptés en dessous. Pour le ping-pong, le baby-foot ou les cartes. Le score est gardé si la tablette redémarre.",
+    "de": "Eine Bildschirmhälfte pro Team: Ein Tippen gibt einen Punkt, die kleine Taste nimmt einen zurück, darunter werden die gewonnenen Sätze gezählt. Für Tischtennis, Tischfußball oder Karten. Der Stand bleibt nach einem Neustart erhalten."
+  },
+  "settings": {
+    "en": "The names can be set with a message: {\"home\": \"Lions\", \"away\": \"Tigers\"}. Touching Sets gives the set and clears the points; holding it takes a set back. Hold New game to clear everything.",
+    "it": "I nomi si impostano con un messaggio: {\"home\": \"Leoni\", \"away\": \"Tigri\"}. Toccando Set si assegna il set e si azzerano i punti; tenendo premuto se ne toglie uno. Tieni premuto Nuova partita per azzerare tutto."
+  },
+  "category": "fun",
+  "author": {
+    "name": "Mosaipy"
+  },
+  "version": 1,
+  "uses": [
+    "messages",
+    "storage"
+  ]
+}

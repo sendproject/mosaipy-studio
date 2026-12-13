@@ -1,0 +1,29 @@
+{
+  "name": {
+    "en": "Opening hours",
+    "it": "Orari di apertura",
+    "es": "Horario de apertura",
+    "fr": "Horaires d'ouverture",
+    "de": "Öffnungszeiten"
+  },
+  "description": {
+    "en": "A sign that says Open or Closed by itself, from the hours of the week. It tells when the shop closes or opens next, turns amber in the last half hour and lists the week with today marked.",
+    "it": "Un cartello che dice Aperto o Chiuso da solo, in base agli orari della settimana. Dice quando il negozio chiude o riapre, diventa ambra nell'ultima mezz'ora ed elenca la settimana con oggi in evidenza.",
+    "es": "Un cartel que dice Abierto o Cerrado por sí solo, según el horario de la semana. Indica cuándo cierra o vuelve a abrir la tienda, se pone ámbar en la última media hora y muestra la semana con el día de hoy marcado.",
+    "fr": "Un panneau qui indique Ouvert ou Fermé tout seul, d'après les horaires de la semaine. Il dit quand le magasin ferme ou rouvre, passe à l'ambre la dernière demi-heure et affiche la semaine avec aujourd'hui en évidence.",
+    "de": "Ein Schild, das von selbst Geöffnet oder Geschlossen zeigt, nach den Zeiten der Woche. Es sagt, wann der Laden schließt oder wieder öffnet, wird in der letzten halben Stunde gelb und listet die Woche mit dem heutigen Tag."
+  },
+  "settings": {
+    "en": "Send a message: {\"name\": \"Bakery Rossi\", \"hours\": {\"mon\": \"08:00-13:00, 15:30-19:30\", \"sun\": \"\"}, \"closed\": [\"2026-12-25\"], \"note\": \"...\"}. Days: mon, tue, wed, thu, fri, sat, sun. An empty day is a closing day.",
+    "it": "Manda un messaggio: {\"name\": \"Panificio Rossi\", \"hours\": {\"mon\": \"08:00-13:00, 15:30-19:30\", \"sun\": \"\"}, \"closed\": [\"2026-12-25\"], \"note\": \"...\"}. Giorni: mon, tue, wed, thu, fri, sat, sun. Un giorno vuoto è di chiusura."
+  },
+  "category": "shop",
+  "author": {
+    "name": "Mosaipy"
+  },
+  "version": 1,
+  "uses": [
+    "messages",
+    "storage"
+  ]
+}

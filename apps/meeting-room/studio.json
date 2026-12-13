@@ -1,0 +1,29 @@
+{
+  "name": {
+    "en": "Meeting room",
+    "it": "Sala riunioni",
+    "es": "Sala de reuniones",
+    "fr": "Salle de réunion",
+    "de": "Besprechungsraum"
+  },
+  "description": {
+    "en": "By the door of a meeting room: green when it is free, red while a meeting is on, amber in the ten minutes before the next one. Beside it, the meetings left in the day.",
+    "it": "Accanto alla porta di una sala riunioni: verde quando è libera, rossa durante una riunione, ambra nei dieci minuti prima della successiva. Di fianco, le riunioni che restano nella giornata.",
+    "es": "Junto a la puerta de una sala de reuniones: verde cuando está libre, roja durante una reunión, ámbar en los diez minutos antes de la siguiente. Al lado, las reuniones que quedan en el día.",
+    "fr": "À côté de la porte d'une salle de réunion : vert quand elle est libre, rouge pendant une réunion, ambre dans les dix minutes avant la suivante. À côté, les réunions qui restent dans la journée.",
+    "de": "Neben der Tür eines Besprechungsraums: grün, wenn er frei ist, rot während einer Besprechung, gelb in den zehn Minuten vor der nächsten. Daneben die Besprechungen, die am Tag noch anstehen."
+  },
+  "settings": {
+    "en": "Send a message: {\"room\": \"Blue room\", \"meetings\": [{\"start\": \"09:30\", \"end\": \"10:30\", \"title\": \"Weekly meeting\", \"who\": \"Anna\"}]}. Add \"date\": \"2026-12-15\" to a meeting for one day only; without it, it is on every day.",
+    "it": "Manda un messaggio: {\"room\": \"Sala blu\", \"meetings\": [{\"start\": \"09:30\", \"end\": \"10:30\", \"title\": \"Riunione settimanale\", \"who\": \"Anna\"}]}. Con \"date\": \"2026-12-15\" una riunione vale solo quel giorno; senza, tutti i giorni."
+  },
+  "category": "office",
+  "author": {
+    "name": "Mosaipy"
+  },
+  "version": 1,
+  "uses": [
+    "messages",
+    "storage"
+  ]
+}

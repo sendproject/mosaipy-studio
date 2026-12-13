@@ -1,0 +1,29 @@
+{
+  "name": {
+    "en": "Guest Wi-Fi",
+    "it": "Wi-Fi ospiti",
+    "es": "Wi-Fi para invitados",
+    "fr": "Wi-Fi invités",
+    "de": "Gäste-WLAN"
+  },
+  "description": {
+    "en": "The network name, the password in large letters and a QR code that a phone's camera reads to join without typing. The code is drawn on the tablet; the password is kept in the tablet's storage and goes nowhere else.",
+    "it": "Il nome della rete, la password a caratteri grandi e un codice QR che la fotocamera del telefono legge per collegarsi senza scrivere. Il codice è disegnato sul tablet; la password resta nella memoria del tablet e non va altrove.",
+    "es": "El nombre de la red, la contraseña en letras grandes y un código QR que la cámara del teléfono lee para conectarse sin escribir. El código se dibuja en la tableta; la contraseña se guarda en la tableta y no va a ningún otro sitio.",
+    "fr": "Le nom du réseau, le mot de passe en grands caractères et un code QR que l'appareil photo du téléphone lit pour se connecter sans rien saisir. Le code est dessiné sur la tablette ; le mot de passe reste dans la tablette et ne va nulle part ailleurs.",
+    "de": "Der Netzwerkname, das Passwort in großen Buchstaben und ein QR-Code, den die Handykamera liest, um sich ohne Tippen zu verbinden. Der Code wird auf dem Tablet gezeichnet; das Passwort bleibt im Speicher des Tablets."
+  },
+  "settings": {
+    "en": "Send a message: {\"name\": \"Casa Rossi\", \"ssid\": \"Rossi-Guests\", \"password\": \"welcome-2026\", \"note\": \"Check-out by 10:30\"}. Optional: \"security\": \"WPA\", \"WEP\" or \"none\"; \"showPassword\": false.",
+    "it": "Manda un messaggio: {\"name\": \"Casa Rossi\", \"ssid\": \"Rossi-Ospiti\", \"password\": \"benvenuti-2026\", \"note\": \"Check-out entro le 10:30\"}. Facoltativi: \"security\": \"WPA\", \"WEP\" o \"none\"; \"showPassword\": false."
+  },
+  "category": "home",
+  "author": {
+    "name": "Mosaipy"
+  },
+  "version": 1,
+  "uses": [
+    "messages",
+    "storage"
+  ]
+}

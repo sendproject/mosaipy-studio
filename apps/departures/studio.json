@@ -1,0 +1,29 @@
+{
+  "name": {
+    "en": "Departures",
+    "it": "Partenze",
+    "es": "Salidas",
+    "fr": "Départs",
+    "de": "Abfahrten"
+  },
+  "description": {
+    "en": "A board with the next buses, trains or shuttles from a timetable you give it, each with its line, where it goes and the minutes left. It works without the network: the times are the timetable's, not live ones.",
+    "it": "Un tabellone con i prossimi autobus, treni o navette presi da un orario che gli dai tu, ognuno con la linea, la destinazione e i minuti che mancano. Funziona senza rete: gli orari sono quelli della tabella, non in tempo reale.",
+    "es": "Un panel con los próximos autobuses, trenes o lanzaderas de un horario que tú le das, cada uno con su línea, su destino y los minutos que faltan. Funciona sin red: las horas son las del horario, no en tiempo real.",
+    "fr": "Un tableau avec les prochains bus, trains ou navettes d'un horaire que vous lui donnez, chacun avec sa ligne, sa destination et les minutes restantes. Il fonctionne sans réseau : les heures sont celles de l'horaire, pas en temps réel.",
+    "de": "Eine Tafel mit den nächsten Bussen, Zügen oder Shuttles aus einem Fahrplan, den du vorgibst, jeweils mit Linie, Ziel und den verbleibenden Minuten. Sie läuft ohne Netz: Die Zeiten stammen aus dem Fahrplan, nicht aus Echtzeitdaten."
+  },
+  "settings": {
+    "en": "Send a message: {\"title\": \"Piazza Roma\", \"lines\": [{\"line\": \"12\", \"to\": \"Station\", \"times\": [\"06:10\", \"06:40\"]}, {\"line\": \"4\", \"to\": \"Hospital\", \"every\": 15, \"from\": \"06:00\", \"until\": \"23:00\", \"days\": [1, 2, 3, 4, 5]}]}.",
+    "it": "Manda un messaggio: {\"title\": \"Piazza Roma\", \"lines\": [{\"line\": \"12\", \"to\": \"Stazione\", \"times\": [\"06:10\", \"06:40\"]}, {\"line\": \"4\", \"to\": \"Ospedale\", \"every\": 15, \"from\": \"06:00\", \"until\": \"23:00\", \"days\": [1, 2, 3, 4, 5]}]}."
+  },
+  "category": "signage",
+  "author": {
+    "name": "Mosaipy"
+  },
+  "version": 1,
+  "uses": [
+    "messages",
+    "storage"
+  ]
+}
